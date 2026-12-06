@@ -1,0 +1,27 @@
+{
+ "client_id": "https://vhailors.github.io/mcp-cimd-3675/probe-cimd-v2.json",
+ "client_name": "Tangem Integration Probe",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials",
+  "urn:ietf:params:oauth:grant-type:device_code",
+  "refresh_token",
+  "urn:ietf:params:oauth:grant-type:token-exchange"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "scope": "mcp mcp:tools offline_access openid profile email",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "RSA",
+    "e": "AQAB",
+    "use": "sig",
+    "alg": "RS256",
+    "kid": "probe1",
+    "n": "rXEG5_yKr2ngafaP7upydvEY83pxzs1zEn8U0F4mSbfod78Ls2B1i3XaA2xgaTM4sJ2y8oT4_IdOIFzcQoR2pNZXrV50HdKTPe_c9uv9lAVrzJgOAEUDhutaBrePtnNIXAl_WlbNP1DbYztzR-IAwNC8Apwyy4uuMk1KWmaEbWZpQ4D5AveeagmsqhxdZNMYXvtRe3bwr6hb-SSJ1HdhOmBQXL5xVWpTjYWVchX7Y598TBaKrIQzT7qLsc3fK9E2Wmx3iI8Hqa604yO02Ukm7W8z0kQfFxhLZMEvSVFNDND9tm2we2OHOcxGBVyDMWHYb6C1_Ut9VdBiQBe1lVbVyQ"
+   }
+  ]
+ }
+}
